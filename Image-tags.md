@@ -1,6 +1,6 @@
 <!-- START_UPDATE_TABLE -->
 | Target | Latest Build Image Tag | Deployed Image Tag in DEV | Deployed Image Tag in TEST | Deployed Image Tag in PROD |
 |:------------:|:------------:|:------------:|:------------:|:------------:|
-| Miro Integration |  |  |  |  |
+| Miro Privacy Popup |  |  |  |  |
 
 <!-- END_UPDATE_TABLE -->
